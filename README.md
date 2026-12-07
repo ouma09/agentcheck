@@ -1,5 +1,7 @@
 # agentcheck
 
+[![CI](https://github.com/ouma09/agentcheck/actions/workflows/ci.yml/badge.svg)](https://github.com/ouma09/agentcheck/actions/workflows/ci.yml)
+
 Framework-agnostic evals for AI agents. Zero dependencies (Python 3.10+).
 
 It scores four things on every run, over repeated trials:
